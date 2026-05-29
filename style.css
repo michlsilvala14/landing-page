@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+}
+
+body div {
+    width: 400px;
+    height: 600px;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+
+    padding: 2rem 3rem;
+    border-radius: 10px;
+    line-height: 2.0;
+    font-size: 18px;
+}
+
+#texto {
+    white-space: pre-wrap;
+}
+
+#texto::after {
+    content: "|";
+    animation: piscar 0.7s infinite;
+}
+
+@keyframes piscar {
+    50% {
+        opacity: 0;
+    }
+}
